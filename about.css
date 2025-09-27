@@ -1,0 +1,76 @@
+html {
+background-color: #ffffff;
+}
+.about {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.about h1 {
+    font-size: 46px;
+    font-weight: 600;
+    color:#ff0000b6;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+
+.about p {
+    color: #000000;
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 22px;
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.row {
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 5%;
+    margin-right: 5%;
+    flex-wrap: wrap;
+
+}
+
+.about-col {
+    flex-basis: 31%;
+    background-color: #7a7d8ec9;
+    border-radius: 10%;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    transition: 0.3s;
+
+
+}
+
+.about-col h3 {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-weight: 800;
+    margin: 10px 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 26px;
+}
+
+.about-col p {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 10px;
+    color: rgb(6, 6, 6);
+    font-size: 22px;
+}
+
+
+.about-col:hover {
+    box-shadow: 0 0 20px 0px rgba(0, 0, 0, 0.8);
+    padding: 10px;
+}
+
+@media (max-width:700px) {
+    .row {
+        flex-direction: column;
+    }
+}

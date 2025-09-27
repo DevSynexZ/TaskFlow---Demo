@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TaskFlow - Login</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css" integrity="sha384-NvKbDTEnL+A8F/AA5Tc5kmMLSJHUO868P+lDtTpJIeQdGYaUIuLr4lVGOEA1OcMy" crossorigin="anonymous">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Roboto+Slab:wght@100..900&display=swap"
+            rel="stylesheet">
+<link rel="stylesheet" href="login.css">
+    </head>
+    <body>
+        <section class="login">
+            <div class="row">
+                 <div class="form-col">
+            <h1>Login</h1>
+            <p>Please insert your username and password</p>
+            
+            <form onsubmit="return checkLogin()">
+                <input type="text" id="username" placeholder="Enter Your Username: " required>
+                <input type="password" id="password" placeholder="Enter Your Password" required>
+                <label>
+                    <input type="checkbox" id="showPass">
+                </label>
+                <button type="submit">Login</button>
+                <button type="submit">Sign Up</button>
+            </form>
+            </div>
+            </div>
+        </section>
+        <script src="login.js"></script>
+    </body>
+</html>
